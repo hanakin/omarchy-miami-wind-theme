@@ -52,6 +52,22 @@ The Miami Wind logo and system info screen.
    fastfetch
    ```
 
+### Icons (Miami Wind)
+
+Matching app and dock icons in Miami Wind colors, forked from Omarchy's Papercraft icons: [omarchy-miami-wind-icons](https://github.com/hanakin/omarchy-miami-wind-icons).
+
+Copy, paste, press Enter:
+
+```bash
+omarchy icons install https://github.com/hanakin/omarchy-miami-wind-icons
+```
+
+This switches to the new icons by itself. To switch back, run:
+
+```bash
+omarchy icons set papercraft
+```
+
 ### Icons (Flatery)
 
 The pink icons for folders and apps.
