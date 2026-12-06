@@ -2,6 +2,11 @@ accent = "#818cf8"
 # Color Omarchy's app icons.
 icon_main = "#f472b6"
 icon_mark = "#22d3ee"
+icon_paper = "#fef08a"
+icon_edge = "#c084fc"
+icon_ink = "#c084fc"
+icon_red = "#ec4899"
+icon_orange = "#c084fc"
 selection = "#f472b6"
 # Dark text on the pink selection, as in the original terminal configs.
 selection_foreground = "#1e1e2e"
