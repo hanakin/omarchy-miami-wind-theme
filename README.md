@@ -54,7 +54,7 @@ The Miami Wind logo and system info screen.
 
 ### Icons (Miami Wind)
 
-Matching app and dock icons in Miami Wind colors, forked from Omarchy’s Papercraft icons: [omarchy-miami-wind-icons](https://github.com/hanakin/omarchy-miami-wind-icons).
+Matching app and dock icons in Miami Wind colors, forked from Omarchy's Papercraft icons: [omarchy-miami-wind-icons](https://github.com/hanakin/omarchy-miami-wind-icons).
 
 Copy, paste, press Enter:
 
